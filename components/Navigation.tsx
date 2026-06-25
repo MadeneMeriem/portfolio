@@ -15,7 +15,6 @@ export default function Navigation({ darkMode, setDarkMode }: NavigationProps) {
     { label: 'About', href: '#about' },
     { label: 'Projects', href: '#projects' },
     { label: 'Skills', href: '#skills' },
-    { label: 'Journey', href: '#journey' },
     { label: 'Experience', href: '#experience' },
     { label: 'Contact', href: '#contact' },
   ]
