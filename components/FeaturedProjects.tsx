@@ -40,12 +40,12 @@ export default function FeaturedProjects() {
       github: 'https://github.com/MadeneMeriem/analyzing-windows-registry-for-evidence',
     },
     {
-      id: 'insider-threat',
-      title: 'Insider Threat Detection',
-      subtitle: 'User Risk Scoring Platform',
-      description: 'Rule-based insider threat platform with risk scoring, behavior analytics, and a Streamlit dashboard for security investigation.',
-      tags: ['Python', 'Pandas', 'Scikit-learn', 'Streamlit', 'MITRE'],
-      github: 'https://github.com/sarrazer24/insider-threat-detection',
+      id: 'malware-analysis-pipeline',
+      title: 'Malware Analysis Automation Pipeline',
+      subtitle: 'Static Analysis & Reporting Service',
+      description: 'A backend service that takes a PE sample and runs it through a full static analysis pipeline: PE parsing, YARA scanning, string extraction, capability detection, and a VirusTotal hash lookup.',
+      tags: ['FastAPI', 'Python', 'YARA', 'FLOSS', 'capa', 'VirusTotal', 'Docker'],
+      github: 'https://github.com/MadeneMeriem/malware-analysis-pipline-automation',
     },
   ]
 
