@@ -47,6 +47,14 @@ export default function FeaturedProjects() {
       tags: ['FastAPI', 'Python', 'YARA', 'FLOSS', 'capa', 'VirusTotal', 'Docker'],
       github: 'https://github.com/MadeneMeriem/malware-analysis-pipline-automation',
     },
+    {
+      id: 'windows-artifact-timeline',
+      title: 'Windows Artifact Timeline',
+      subtitle: 'Forensic Artifact Correlation Tool',
+      description: 'A tool that reads Windows forensic artifacts (MFT, EVTX, Prefetch, Registry) and correlates them into a unified timeline with MITRE ATT&CK tagging and IOC enrichment.',
+      tags: ['Python', 'Flask', 'SQLite', 'DFIR', 'MFT', 'EVTX'],
+      github: 'https://github.com/MadeneMeriem/windows-artifact-timeline',
+    },
   ]
 
   const containerVariants = {

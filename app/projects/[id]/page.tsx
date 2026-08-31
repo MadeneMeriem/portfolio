@@ -117,6 +117,28 @@ export default function ProjectPage() {
         'Implemented comprehensive PDF reporting for analysis results',
       ],
     },
+    'windows-artifact-timeline': {
+      title: 'Windows Artifact Timeline',
+      subtitle: 'Forensic Artifact Correlation Tool',
+      year: '2026',
+      team: 'Personal Project',
+      description: 'A tool that reads Windows forensic artifacts — MFT, EVTX, Prefetch, Registry — and correlates them into one timeline of what happened on a machine.',
+      fullDescription: 'A backend forensic pipeline and web UI that parses MFT, EVTX, Prefetch, and Registry artifacts into a common event format. It stores events in SQLite, deduplicates cross-artifact entries, tags events with MITRE ATT&CK technique IDs based on heuristics, and clusters related events into incident threads.',
+      features: [
+        'Parses $MFT, NTUSER.DAT, .evtx, and .pf files',
+        'Cross-artifact deduplication and MITRE ATT&CK tagging',
+        'Live progress tracking for bulk KAPE folder uploads',
+        'Interactive timeline visualization in the web UI',
+        'Event clustering into incident threads'
+      ],
+      technologies: ['Python 3.13', 'Flask', 'SQLite', 'analyzeMFT', 'python-evtx', 'python-registry', 'libscca-python', 'vis-timeline.js', 'pytest'],
+      github: 'https://github.com/MadeneMeriem/windows-artifact-timeline',
+      keyAchievements: [
+        'Automated the correlation of disparate Windows forensic artifacts',
+        'Implemented heuristics for MITRE ATT&CK tagging',
+        'Built a 41-test suite for parsers, storage, and API validation'
+      ],
+    },
   }
 
   const project = projectsData[projectId]
