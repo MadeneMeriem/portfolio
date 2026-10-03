@@ -18,18 +18,6 @@ export default function TechnicalArsenal() {
       skills: ['Python', 'Bash', 'C', 'SQL'],
     },
     {
-      title: 'DevOps & Cloud',
-      skills: ['Docker', 'Kubernetes', 'Git', 'Jenkins', 'Openstack', 'Microstack'],
-    },
-    {
-      title: 'Backend & Databases',
-      skills: ['Laravel', 'PostgreSQL', 'MySQL', 'MongoDB', 'Cassandra', 'Neo4j', 'Firebase', 'OLAP', 'NoSQL'],
-    },
-    {
-      title: 'Operating Systems',
-      skills: ['Kali Linux', 'Ubuntu', 'Windows'],
-    },
-    {
       title: 'Threat Intelligence & Expertise',
       skills: ['IOC Analysis', 'Malware Intelligence', 'MITRE ATT&CK', 'Attack Surface Analysis'],
     },
